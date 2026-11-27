@@ -1,7 +1,7 @@
 # Face Recognition Attendance System
 # سیستم حضور و غیاب با تشخیص چهره
 
-[🇺🇸 English](#english) | [🇮🇷 فارسی](#persian)
+[🇺🇸 English](#english) 
 
 ---
 
